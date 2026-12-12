@@ -10,11 +10,13 @@
 
 ## 🚀 Sobre mim
 
-Sou estudante de Engenharia de Software com mais de 2 anos de experiência prática no setor agroindustrial, atuando no desenvolvimento de sistemas, automação de processos e suporte técnico.
+Sou estudante de Engenharia de Software (UNINTER, conclusão prevista para 2027) com mais de 3 anos de experiência prática, atuando no desenvolvimento de sistemas, automação de processos e suporte técnico.
 
-Construo soluções reais — de automação de planilhas com VBA e APIs RESTs a Sistemas Multiplataformas em C# com ASP.NET Core e SQL Server
+Construo soluções reais — de automação de planilhas com VBA e APIs REST a sistemas web em C# com ASP.NET Core, SQL Server e React.
 
-Baseado em Ijuí/RS · Disponível para estágio e vagas júnior.
+Tenho interesse em pesquisa nas áreas de algoritmos, otimização combinatória, programação linear e computação aplicada à engenharia.
+
+Baseado em Ijuí/RS · Aberto a iniciação científica e oportunidades em desenvolvimento.
 
 ---
 
@@ -31,8 +33,8 @@ Baseado em Ijuí/RS · Disponível para estágio e vagas júnior.
 
 ## 📂 Projetos em Destaque
 
-### 🌱 [IrriAgro Inteligente](https://github.com/joaomenegazzi)
-Sistema de gestão e otimização de irrigação agrícola com API REST, banco de dados relacional e geração de relatórios. Desenvolvido em C# + ASP.NET Core + SQL Server.
+### 🌱 [HydroMind (TCC)](https://github.com/joaomenegazzi)
+Sistema web de gestão e automação de irrigação para horticultura de precisão, com API REST, banco de dados relacional, relatórios e indicadores. Stack: ASP.NET Core · Entity Framework Core · SQL Server · React.
 
 ### 🌾 [CrudAgricola API](https://github.com/joaomenegazzi)
 API REST para gestão de projetos agrícolas com CRUD completo de Clientes, Projetos e Tarefas. Stack: ASP.NET Core · Entity Framework Core · SQL Server.
@@ -62,4 +64,4 @@ Modelo de IA para geração e classificação de amostras de dados agrícolas us
 
 ---
 
-*Disponível para estágio em desenvolvimento de software, automação e tecnologia.*
+*Aberto a iniciação científica, projetos de pesquisa e oportunidades em desenvolvimento de software.*

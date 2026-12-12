@@ -111,6 +111,19 @@
   .icon-autocad { color: #E51937; }
   .icon-db { color: #F0997B; }
   .icon-ai { color: #AFA9EC; }
+  .icon-react { color: #61DAFB; }
+  .icon-dotnet { color: #AFA9EC; }
+
+  /* RESEARCH */
+  .research-intro { font-size: 15px; line-height: 1.8; color: var(--muted); max-width: 720px; margin-bottom: 2.5rem; }
+  .research-intro strong { color: var(--text); font-weight: 500; }
+  .research-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+  .research-item { background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; padding: 1.5rem; }
+  .research-item i { font-size: 20px; color: var(--accent); margin-bottom: 0.9rem; display: block; }
+  .research-item h3 { font-size: 15px; font-weight: 700; margin-bottom: 0.5rem; }
+  .research-item p { font-size: 12px; line-height: 1.6; color: var(--muted); font-family: 'DM Mono', monospace; }
+  .research-note { margin-top: 2rem; font-size: 12px; font-family: 'DM Mono', monospace; color: var(--muted); line-height: 1.7; }
+  .research-note span { color: var(--accent2); }
 
   /* PROJECTS */
   .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
@@ -155,7 +168,7 @@
   footer { max-width: 1100px; margin: 0 auto; padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; font-size: 12px; font-family: 'DM Mono', monospace; color: var(--muted); }
 
   @media (max-width: 700px) {
-    nav { padding: 1rem 1.5rem; } .nav-links { gap: 1rem; }
+    nav { padding: 1rem 1.25rem; gap: 1rem; } .nav-links { gap: 0.85rem; } .nav-links a { font-size: 12px; } .nav-links a[href="#experiencia"] { display: none; }
     .hero { padding: 7rem 1.5rem 3rem; } .section-wrap { padding: 4rem 1.5rem; }
     .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
     .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
@@ -169,8 +182,9 @@
   <div class="nav-logo">JM.dev</div>
   <div class="nav-links">
     <a href="#sobre">sobre</a>
-    <a href="#stack">stack</a>
+    <a href="#pesquisa">pesquisa</a>
     <a href="#projetos">projetos</a>
+    <a href="#experiencia">experiência</a>
     <a href="#contato">contato</a>
   </div>
 </nav>
@@ -179,9 +193,9 @@
 <section class="hero" id="home">
   <div class="hero-inner">
     <img src="Foto de Perfil.png" alt="João Menegazzi" class="hero-photo">
-    <div class="hero-tag">disponível para estágio</div>
+    <div class="hero-tag">aberto a iniciação científica</div>
     <h1>João<br><span>Menegazzi</span></h1>
-    <p class="hero-desc">Estudante de Engenharia de Software construindo sistemas reais — de automação agrícola a aplicativos multiplataforma. Ijuí/RS.</p>
+    <p class="hero-desc">Estudante de Engenharia de Software interessado em algoritmos, otimização e computação aplicada à engenharia — construindo sistemas reais, da automação de projetos de irrigação a aplicações web. Ijuí/RS.</p>
     <div class="hero-ctas">
       <a href="#projetos" class="btn-primary">Ver projetos →</a>
       <a href="#contato" class="btn-outline">Entrar em contato</a>
@@ -198,15 +212,48 @@
     <div class="about-grid">
       <div class="about-text">
         <h2>Tecnologia<br>aplicada ao<br>mundo real.</h2>
-        <p>Sou estudante de <strong>Engenharia de Software</strong> na Uninter, com experiência prática desde 2023 desenvolvendo sistemas que resolvem problemas concretos — da automação de levantamento de materiais no AutoCAD ao controle inteligente de irrigação.</p>
-        <p>Combino desenvolvimento de software com visão de gestão de projetos, sempre buscando soluções que unem eficiência e tecnologia.</p>
+        <p>Sou estudante de <strong>Engenharia de Software</strong> na Uninter, com experiência prática desde 2023 desenvolvendo sistemas que resolvem problemas concretos — da automação de levantamento de materiais no AutoCAD à gestão de irrigação, tema do meu TCC.</p>
+        <p>Paralelamente, estudo os <strong>fundamentos da Ciência da Computação</strong> — matemática discreta, algoritmos, complexidade e teoria da computação — com o objetivo de seguir para a pesquisa e para o mestrado.</p>
       </div>
       <div class="about-stats">
-        <div class="stat-card"><div class="stat-num teal">2+</div><div class="stat-label">anos de experiência</div></div>
-        <div class="stat-card"><div class="stat-num purple">4</div><div class="stat-label">projetos ativos</div></div>
-        <div class="stat-card" style="grid-column: span 2;"><div class="stat-num coral">Python · C# · VBA</div><div class="stat-label">principais linguagens</div></div>
+        <div class="stat-card"><div class="stat-num teal">3+</div><div class="stat-label">anos de experiência</div></div>
+        <div class="stat-card"><div class="stat-num purple">2027</div><div class="stat-label">conclusão da graduação (previsão)</div></div>
+        <div class="stat-card" style="grid-column: span 2;"><div class="stat-num coral">C# · Python · SQL</div><div class="stat-label">principais linguagens</div></div>
       </div>
     </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- PESQUISA -->
+<section id="pesquisa">
+  <div class="section-wrap">
+    <div class="section-label">02 — INTERESSES DE PESQUISA</div>
+    <p class="research-intro">Busco iniciação científica para aprofundar a base matemática e algorítmica da computação. Meu interesse está em <strong>problemas de otimização com aplicação real</strong> — como o dimensionamento de sistemas de irrigação, que acompanhei por anos na prática profissional.</p>
+    <div class="research-grid">
+      <div class="research-item">
+        <i class="fa-solid fa-diagram-project"></i>
+        <h3>Otimização combinatória</h3>
+        <p>programação linear e inteira · heurísticas · pesquisa operacional</p>
+      </div>
+      <div class="research-item">
+        <i class="fa-solid fa-code-branch"></i>
+        <h3>Algoritmos e complexidade</h3>
+        <p>estruturas de dados · análise experimental · comparação de algoritmos</p>
+      </div>
+      <div class="research-item">
+        <i class="fa-solid fa-square-root-variable"></i>
+        <h3>Métodos numéricos</h3>
+        <p>modelagem matemática · simulação computacional</p>
+      </div>
+      <div class="research-item">
+        <i class="fa-solid fa-gears"></i>
+        <h3>Computação aplicada à engenharia</h3>
+        <p>irrigação · automação de projetos CAD · IA aplicada</p>
+      </div>
+    </div>
+    <p class="research-note"><span>// estudando agora:</span> matemática discreta, algoritmos, complexidade e teoria da computação</p>
   </div>
 </section>
 
@@ -215,17 +262,22 @@
 <!-- STACK -->
 <section id="stack">
   <div class="section-wrap">
-    <div class="section-label">02 — STACK TÉCNICO</div>
+    <div class="section-label">03 — STACK TÉCNICO</div>
     <div class="stack-grid">
+      <div class="stack-item">
+        <div class="stack-icon"><i class="devicon-csharp-plain icon-csharp"></i></div>
+        <div class="stack-name">C# / ASP.NET Core</div>
+        <div class="stack-desc">APIs REST · Entity Framework · .NET MAUI</div>
+      </div>
       <div class="stack-item">
         <div class="stack-icon"><i class="fa-brands fa-python icon-python"></i></div>
         <div class="stack-name">Python</div>
         <div class="stack-desc">automação · machine learning · scripts</div>
       </div>
       <div class="stack-item">
-        <div class="stack-icon"><i class="devicon-csharp-plain icon-csharp"></i></div>
-        <div class="stack-name">C# / .NET MAUI</div>
-        <div class="stack-desc">apps multiplataforma · desktop · mobile</div>
+        <div class="stack-icon"><i class="fa-brands fa-react icon-react"></i></div>
+        <div class="stack-name">React</div>
+        <div class="stack-desc">interfaces web · front-end</div>
       </div>
       <div class="stack-item">
         <div class="stack-icon"><i class="fa-solid fa-table icon-excel"></i></div>
@@ -239,8 +291,8 @@
       </div>
       <div class="stack-item">
         <div class="stack-icon"><i class="fa-solid fa-database icon-db"></i></div>
-        <div class="stack-name">Banco de Dados</div>
-        <div class="stack-desc">integração · relatórios · persistência</div>
+        <div class="stack-name">SQL Server</div>
+        <div class="stack-desc">modelagem relacional · consultas · persistência</div>
       </div>
       <div class="stack-item">
         <div class="stack-icon"><i class="fa-solid fa-brain icon-ai"></i></div>
@@ -256,8 +308,38 @@
 <!-- PROJETOS -->
 <section id="projetos">
   <div class="section-wrap">
-    <div class="section-label">03 — PROJETOS</div>
+    <div class="section-label">04 — PROJETOS</div>
     <div class="projects-grid">
+
+      <div class="project-card amber">
+        <div class="project-year">2024 — presente · TCC</div>
+        <div class="project-status status-wip"><span class="status-dot"></span> em desenvolvimento</div>
+        <h3>HydroMind</h3>
+        <p>Sistema web de gestão e automação de irrigação para horticultura de precisão, desenvolvido como Trabalho de Conclusão de Curso. API REST, banco relacional, relatórios e indicadores, com evolução prevista para um módulo de decisão inteligente.</p>
+        <div class="project-tags">
+          <span class="tag">ASP.NET Core</span><span class="tag">Entity Framework</span><span class="tag">SQL Server</span><span class="tag">React</span>
+        </div>
+      </div>
+
+      <div class="project-card purple">
+        <div class="project-year">protótipo base do TCC</div>
+        <div class="project-status status-done"><span class="status-dot"></span> concluído</div>
+        <h3>CrudAgricola API</h3>
+        <p>API REST para gestão de projetos agrícolas, com CRUD completo de clientes, projetos e tarefas.</p>
+        <div class="project-tags">
+          <span class="tag">ASP.NET Core</span><span class="tag">Entity Framework Core</span><span class="tag">SQL Server</span>
+        </div>
+      </div>
+
+      <div class="project-card coral">
+        <div class="project-year">2026 — presente</div>
+        <div class="project-status status-wip"><span class="status-dot"></span> em planejamento</div>
+        <h3>Gestão de Equipamentos e Ordens de Serviço</h3>
+        <p>Sistema web para gestão de clientes, equipamentos de radiologia, ordens de serviço e equipe técnica. Em fase de levantamento de requisitos e modelagem (casos de uso).</p>
+        <div class="project-tags">
+          <span class="tag">Requisitos</span><span class="tag">Modelagem UML</span><span class="tag">Sistema Web</span>
+        </div>
+      </div>
 
       <div class="project-card teal">
         <div class="project-year">2024</div>
@@ -282,16 +364,6 @@
       <div class="project-card amber">
         <div class="project-year">2024 — presente</div>
         <div class="project-status status-wip"><span class="status-dot"></span> em desenvolvimento</div>
-        <h3>IrriAgro Inteligente</h3>
-        <p>Sistema completo de controle e otimização de irrigação com banco de dados, automação de relatórios e interface multiplataforma em .NET MAUI.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span><span class="tag">.NET MAUI</span><span class="tag">Banco de Dados</span><span class="tag">Automação</span>
-        </div>
-      </div>
-
-      <div class="project-card coral">
-        <div class="project-year">2024 — presente</div>
-        <div class="project-status status-wip"><span class="status-dot"></span> em desenvolvimento</div>
         <h3>Obsidian + To-Do</h3>
         <p>Aplicativo multiplataforma de produtividade com importação de tarefas via Excel e interface minimalista para gerenciamento de projetos pessoais.</p>
         <div class="project-tags">
@@ -308,9 +380,32 @@
 <!-- EXPERIÊNCIA -->
 <section id="experiencia">
   <div class="section-wrap">
-    <div class="section-label">04 — EXPERIÊNCIA</div>
+    <div class="section-label">05 — FORMAÇÃO E EXPERIÊNCIA</div>
     <div class="exp-item">
-      <div><div class="exp-date">Jan/2023 — 2025</div></div>
+      <div><div class="exp-date">2023 — Jul/2027 (previsão)</div></div>
+      <div>
+        <div class="exp-company">Centro Universitário Internacional UNINTER</div>
+        <div class="exp-role">bacharelado em engenharia de software</div>
+        <ul class="exp-list">
+          <li>TCC: HydroMind — sistema web de gestão e automação de irrigação</li>
+          <li>Estudo complementar de fundamentos de Ciência da Computação e matemática aplicada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div><div class="exp-date">2026 — presente</div></div>
+      <div>
+        <div class="exp-company">Praxis Proteção Radiológica</div>
+        <div class="exp-role">suporte técnico e administrativo</div>
+        <ul class="exp-list">
+          <li>Cadastro de clientes, entrada de dados e organização de arquivos técnicos</li>
+          <li>Desenhos técnicos em AutoCAD</li>
+          <li>Levantamento de requisitos e modelagem de um sistema web de gestão de equipamentos e ordens de serviço</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-item">
+      <div><div class="exp-date">Jan/2023 — Mar/2026</div></div>
       <div>
         <div class="exp-company">Irriagro Sistemas de Irrigação</div>
         <div class="exp-role">projetista / suporte técnico e administrativo</div>
@@ -329,9 +424,9 @@
 <!-- CONTATO -->
 <div class="contact-wrap" id="contato">
   <div class="contact-inner">
-    <div class="section-label">05 — CONTATO</div>
-    <h2>Vamos <span>trabalhar</span><br>juntos?</h2>
-    <p>Estou disponível para estágio em desenvolvimento de software, automação e tecnologia. Baseado em Ijuí/RS.</p>
+    <div class="section-label">06 — CONTATO</div>
+    <h2>Vamos <span>conversar</span>?</h2>
+    <p>Aberto a iniciação científica, projetos de pesquisa e oportunidades em desenvolvimento de software. Baseado em Ijuí/RS.</p>
     <div class="contact-links">
       <a href="mailto:joaomenegazzi368@gmail.com" class="contact-link">
         <i class="fa-solid fa-envelope" style="color:var(--accent)"></i>
@@ -354,7 +449,7 @@
 </div>
 
 <footer>
-  <span>© 2025 João Pedro dos Santos Menegazzi</span>
+  <span>© 2026 João Pedro dos Santos Menegazzi</span>
   <span>Ijuí · RS · Brasil</span>
 </footer>
 
