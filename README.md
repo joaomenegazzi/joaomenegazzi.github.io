@@ -39,12 +39,6 @@ Sistema web de gestão e automação de irrigação para horticultura de precis�
 ### 🌾 [CrudAgricola API](https://github.com/joaomenegazzi)
 API REST para gestão de projetos agrícolas com CRUD completo de Clientes, Projetos e Tarefas. Stack: ASP.NET Core · Entity Framework Core · SQL Server.
 
-### 📋 [Obsidian + To-Do](https://github.com/joaomenegazzi)
-Aplicativo multiplataforma de produtividade desenvolvido em C# e .NET MAUI, com importação de tarefas via planilhas Excel.
-
-### 🤖 [Sistema de Treinamento de IA](https://github.com/joaomenegazzi)
-Modelo de IA para geração e classificação de amostras de dados agrícolas usando Python e aprendizado supervisionado.
-
 ---
 
 ## 📊 GitHub Stats
