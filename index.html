@@ -143,6 +143,8 @@
   .project-card h3 { font-size: 18px; font-weight: 800; margin-bottom: 0.75rem; letter-spacing: -0.01em; }
   .project-card p { font-size: 13px; line-height: 1.7; color: var(--muted); margin-bottom: 1.5rem; }
   .project-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+  .project-link { display: inline-block; margin-top: 1.1rem; font-size: 12px; font-family: 'DM Mono', monospace; color: var(--accent); text-decoration: none; }
+  .project-link:hover { text-decoration: underline; }
   .tag { font-size: 10px; font-family: 'DM Mono', monospace; background: rgba(255,255,255,0.05); border: 1px solid var(--border2); border-radius: 4px; padding: 3px 8px; color: var(--muted); }
 
   /* EXPERIENCE */
@@ -272,7 +274,7 @@
       <div class="stack-item">
         <div class="stack-icon"><i class="fa-brands fa-python icon-python"></i></div>
         <div class="stack-name">Python</div>
-        <div class="stack-desc">automação · scripts</div>
+        <div class="stack-desc">FastAPI · automação · scripts</div>
       </div>
       <div class="stack-item">
         <div class="stack-icon"><i class="fa-brands fa-react icon-react"></i></div>
@@ -308,41 +310,32 @@
 
       <div class="project-card amber">
         <div class="project-year">2024 — presente · TCC</div>
-        <div class="project-status status-wip"><span class="status-dot"></span> em desenvolvimento</div>
+        <div class="project-status status-done"><span class="status-dot"></span> protótipo funcional</div>
         <h3>HydroMind</h3>
-        <p>Sistema web de gestão e automação de irrigação para horticultura de precisão, desenvolvido como Trabalho de Conclusão de Curso. API REST, banco relacional, relatórios e indicadores, com evolução prevista para um módulo de decisão inteligente.</p>
+        <p>Sistema web full stack de gestão de projetos de irrigação: clientes, projetos e tarefas com regras de negócio, dashboard de indicadores e relatório de andamento por projeto. API REST em camadas, documentação Swagger e 77 testes de integração automatizados.</p>
         <div class="project-tags">
-          <span class="tag">ASP.NET Core</span><span class="tag">Entity Framework</span><span class="tag">SQL Server</span><span class="tag">React</span>
+          <span class="tag">ASP.NET Core</span><span class="tag">EF Core</span><span class="tag">SQL Server</span><span class="tag">React</span>
         </div>
+        <a class="project-link" href="https://github.com/joaomenegazzi/hydromind" target="_blank" rel="noopener">ver código no GitHub →</a>
       </div>
 
-      <div class="project-card purple">
-        <div class="project-year">protótipo base do TCC</div>
+      <div class="project-card teal">
+        <div class="project-year">2025</div>
         <div class="project-status status-done"><span class="status-dot"></span> concluído</div>
-        <h3>CrudAgricola API</h3>
-        <p>API REST para gestão de projetos agrícolas, com CRUD completo de clientes, projetos e tarefas.</p>
+        <h3>Plugin AutoCAD — Lista de Materiais</h3>
+        <p>Plugin desenvolvido com a API .NET da Autodesk que automatiza o levantamento de materiais em projetos de irrigação: percorre os blocos do desenho, lê código, descrição e quantidade (inclusive de blocos aninhados) e exporta a lista em CSV, Excel ou PDF.</p>
         <div class="project-tags">
-          <span class="tag">ASP.NET Core</span><span class="tag">Entity Framework Core</span><span class="tag">SQL Server</span>
+          <span class="tag">C#</span><span class="tag">.NET</span><span class="tag">AutoCAD API</span><span class="tag">SQLite</span>
         </div>
       </div>
 
       <div class="project-card coral">
         <div class="project-year">2026 — presente</div>
-        <div class="project-status status-wip"><span class="status-dot"></span> em planejamento</div>
-        <h3>Gestão de Equipamentos e Ordens de Serviço</h3>
-        <p>Sistema web para gestão de clientes, equipamentos de radiologia, ordens de serviço e equipe técnica. Em fase de levantamento de requisitos e modelagem (casos de uso).</p>
+        <div class="project-status status-wip"><span class="status-dot"></span> em desenvolvimento</div>
+        <h3>Sistema de Gestão — Proteção Radiológica</h3>
+        <p>Sistema web para substituir um sistema legado em Access. Primeiro módulo funcionando em ambiente de desenvolvimento: cadastro de clientes com múltiplos endereços, busca, paginação, controle de edição concorrente e migrações versionadas, com testes automatizados.</p>
         <div class="project-tags">
-          <span class="tag">Requisitos</span><span class="tag">Modelagem UML</span><span class="tag">Sistema Web</span>
-        </div>
-      </div>
-
-      <div class="project-card teal">
-        <div class="project-year">2024</div>
-        <div class="project-status status-done"><span class="status-dot"></span> concluído</div>
-        <h3>Script IrriAgro — AutoCAD → CSV</h3>
-        <p>Script Python que lê automaticamente blocos e atributos de projetos de irrigação no AutoCAD, identifica peças, códigos e quantidades, e exporta uma lista de materiais em CSV — eliminando o levantamento manual.</p>
-        <div class="project-tags">
-          <span class="tag">Python</span><span class="tag">AutoCAD</span><span class="tag">CSV</span><span class="tag">Automação</span>
+          <span class="tag">FastAPI</span><span class="tag">PostgreSQL</span><span class="tag">React</span><span class="tag">TypeScript</span>
         </div>
       </div>
 
@@ -376,7 +369,7 @@
         <ul class="exp-list">
           <li>Cadastro de clientes, entrada de dados e organização de arquivos técnicos</li>
           <li>Desenhos técnicos em AutoCAD</li>
-          <li>Levantamento de requisitos e modelagem de um sistema web de gestão de equipamentos e ordens de serviço</li>
+          <li>Desenvolvimento de um sistema web (FastAPI, React/TypeScript e PostgreSQL) para substituir o sistema legado em Access</li>
         </ul>
       </div>
     </div>
@@ -386,7 +379,7 @@
         <div class="exp-company">Irriagro Sistemas de Irrigação</div>
         <div class="exp-role">projetista / suporte técnico e administrativo</div>
         <ul class="exp-list">
-          <li>Desenvolvimento de script Python para extração automática de peças do AutoCAD (DWG → CSV)</li>
+          <li>Desenvolvimento de plugin AutoCAD em C#/.NET para extração automática da lista de materiais (CSV, Excel e PDF)</li>
           <li>Automação de planilhas de orçamento com Excel avançado e macros VBA</li>
           <li>Desenvolvimento de sistemas internos com Python e .NET MAUI</li>
           <li>Planejamento e acompanhamento de projetos agrícolas</li>

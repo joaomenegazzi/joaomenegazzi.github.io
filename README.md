@@ -33,11 +33,14 @@ Baseado em Ijuí/RS · Aberto a iniciação científica e oportunidades em desen
 
 ## 📂 Projetos em Destaque
 
-### 🌱 [HydroMind (TCC)](https://github.com/joaomenegazzi)
-Sistema web de gestão e automação de irrigação para horticultura de precisão, com API REST, banco de dados relacional, relatórios e indicadores. Stack: ASP.NET Core · Entity Framework Core · SQL Server · React.
+### 🌱 [HydroMind (TCC)](https://github.com/joaomenegazzi/hydromind)
+Sistema web full stack de gestão de projetos de irrigação, com CRUD de clientes, projetos e tarefas, dashboard, relatórios, Swagger e 77 testes de integração. Stack: ASP.NET Core 9 · EF Core · SQL Server · React.
 
-### 🌾 [CrudAgricola API](https://github.com/joaomenegazzi)
-API REST para gestão de projetos agrícolas com CRUD completo de Clientes, Projetos e Tarefas. Stack: ASP.NET Core · Entity Framework Core · SQL Server.
+### 📐 Plugin AutoCAD — Lista de Materiais
+Plugin em C#/.NET que lê blocos e atributos de desenhos do AutoCAD, inclusive blocos aninhados, e exporta a lista de materiais em CSV, Excel ou PDF.
+
+### 🏥 Sistema de Gestão — Proteção Radiológica
+Sistema web em desenvolvimento para substituir um sistema legado em Access. Stack: Python · FastAPI · PostgreSQL · React · TypeScript.
 
 ---
 
