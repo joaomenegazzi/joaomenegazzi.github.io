@@ -25,9 +25,10 @@ Baseado em Ijuí/RS · Aberto a iniciação científica e oportunidades em desen
 | Linguagens | Frameworks | Ferramentas |
 |---|---|---|
 | C# | ASP.NET Core | Git / GitHub |
-| Python | .NET MAUI | SQL Server |
-| VBA | Entity Framework | VS Code |
-| SQL | | AutoCAD |
+| Python | Entity Framework Core | SQL Server |
+| TypeScript / JavaScript | React | PostgreSQL |
+| VBA | FastAPI | AutoCAD (API .NET) |
+| SQL | | VS Code |
 
 ---
 
