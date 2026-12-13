@@ -36,7 +36,7 @@ Baseado em Ijuí/RS · Aberto a iniciação científica e oportunidades em desen
 ### 🌱 [HydroMind (TCC)](https://github.com/joaomenegazzi/hydromind)
 Sistema web full stack de gestão de projetos de irrigação, com CRUD de clientes, projetos e tarefas, dashboard, relatórios, Swagger e 77 testes de integração. Stack: ASP.NET Core 9 · EF Core · SQL Server · React.
 
-### 📐 Plugin AutoCAD — Lista de Materiais
+### 📐 [Plugin AutoCAD — Lista de Materiais](https://github.com/joaomenegazzi/autocad-bom-export)
 Plugin em C#/.NET que lê blocos e atributos de desenhos do AutoCAD, inclusive blocos aninhados, e exporta a lista de materiais em CSV, Excel ou PDF.
 
 ### 🏥 Sistema de Gestão — Proteção Radiológica
